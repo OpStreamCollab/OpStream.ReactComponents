@@ -1,0 +1,61 @@
+{
+  "name": "opstream-react",
+  "version": "0.1.0",
+  "description": "Collaborative form components for React, powered by OpStream. Wrap a plain form once with <CollabForm> and every named field becomes real-time multiplayer — presence, soft locks and live sync — with no per-field wiring.",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "opstream",
+    "react",
+    "collaboration",
+    "realtime",
+    "forms",
+    "presence",
+    "signalr",
+    "collaborative-editing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpStreamCollab/OpStream.ReactComponents.git"
+  },
+  "homepage": "https://github.com/OpStreamCollab/OpStream.ReactComponents#readme",
+  "bugs": {
+    "url": "https://github.com/OpStreamCollab/OpStream.ReactComponents/issues"
+  },
+  "license": "MIT",
+  "author": "jvera71",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "@microsoft/signalr": ">=8.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  }
+}
